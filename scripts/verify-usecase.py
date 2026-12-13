@@ -284,6 +284,9 @@ def parse_source_urls_from_markdown(path: str):
             # heuristic: if the ')' is not matched by a preceding '(', drop it
             if url.count('(') < url.count(')'):
                 url = url[:-1]
+        # Loopback addresses are local config examples (e.g. an OTLP endpoint), not sources.
+        if re.match(r'https?://(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])([:/]|$)', url, re.IGNORECASE):
+            continue
         if url not in seen and not url.startswith('https://github.com/') and not url.endswith(image_exts):
             seen.add(url)
             urls.append(url)
