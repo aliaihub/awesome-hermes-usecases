@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-96-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-97-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -45,7 +45,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 - [Hosting & Model Providers](#hosting--model-providers) · 14
 - [Interfaces & Integrations](#interfaces--integrations) · 11
-- [Orchestration & Agent Memory](#orchestration--agent-memory) · 15
+- [Orchestration & Agent Memory](#orchestration--agent-memory) · 16
 - [Observability & Evaluation](#observability--evaluation) · 6
 
 **Formats:** **Local demo** includes a starter in this repo; **Plugin**, **Skill**, and **Project** link to an implementation; **Guide** provides a runbook or configuration; **Case study** describes a deployment that may include private components; **Walkthrough** includes planning examples.
@@ -215,6 +215,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Cited Markdown memory (GBrain)](usecases/gbrain-cited-markdown-memory.md) | Cited answers from a typed graph over your Markdown notes, shared with other agents over MCP. | Project |
 | [Lossless context engine (LCM-X)](usecases/lcm-x-lossless-context.md) | Bounded prompts with every raw turn kept and recoverable after compaction. | Plugin |
 | [Self-memory and replacement-model training (Icarus)](usecases/icarus-self-memory-training.md) | Shared Markdown memory from sessions, exportable as fine-tuning data for a cheaper replacement model. | Plugin |
+| [Hermes Super Agent](usecases/hermes-super-agent.md) | Responsive chat turns, briefed background subagents, repeat-loop guards, and verified task delivery. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 

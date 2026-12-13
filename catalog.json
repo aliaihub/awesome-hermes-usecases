@@ -773,6 +773,15 @@
       "validation": "Sources linked below; workflow not run during this catalog update."
     },
     {
+      "slug": "hermes-super-agent",
+      "title": "Hermes Super Agent",
+      "category": "Orchestration & Agent Memory",
+      "outcome": "Responsive chat turns, briefed background subagents, repeat-loop guards, and verified task delivery.",
+      "format": "Plugin",
+      "requires": "Hermes Agent with plugin hooks and subagent delegation; super-agent plugin; SQLite (Python stdlib).",
+      "validation": "Tested live by author on Hermes Agent v1.0.x (Weixin gateway) with super-agent v0.2.6: verified turn-budget enforcement, delegate_task brief injection, repeat-loop detection, and SQLite ledger handoff across background subagents."
+    },
+    {
       "slug": "inkbox-email-phone-identity",
       "title": "Email, phone, SMS, and iMessage identity (Inkbox)",
       "category": "Interfaces & Integrations",
