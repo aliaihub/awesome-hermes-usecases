@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-82-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-89-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -34,19 +34,19 @@ Six entry points, from everyday automation to specialist tools. These are featur
 **Browse workflows by goal**
 
 - [Business & Administration](#business--administration) · 10
-- [Coding & Engineering](#coding--engineering) · 8
-- [Content & Marketing](#content--marketing) · 8
+- [Coding & Engineering](#coding--engineering) · 9
+- [Content & Marketing](#content--marketing) · 9
 - [Personal Productivity](#personal-productivity) · 7
-- [Knowledge & Research](#knowledge--research) · 3
+- [Knowledge & Research](#knowledge--research) · 4
 - [Home & Devices](#home--devices) · 3
 - [Infrastructure & Security](#infrastructure--security) · 5
 
 **Configure and extend Hermes**
 
 - [Hosting & Model Providers](#hosting--model-providers) · 14
-- [Interfaces & Integrations](#interfaces--integrations) · 7
-- [Orchestration & Agent Memory](#orchestration--agent-memory) · 12
-- [Observability & Evaluation](#observability--evaluation) · 5
+- [Interfaces & Integrations](#interfaces--integrations) · 8
+- [Orchestration & Agent Memory](#orchestration--agent-memory) · 14
+- [Observability & Evaluation](#observability--evaluation) · 6
 
 **Formats:** **Local demo** includes a starter in this repo; **Plugin**, **Skill**, and **Project** link to an implementation; **Guide** provides a runbook or configuration; **Case study** describes a deployment that may include private components; **Walkthrough** includes planning examples.
 
@@ -85,6 +85,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Function-calling patterns](usecases/function-calling-patterns.md) | Examples of tool registration, structured output, and recursive multi-step planning. | Project |
 | [Reverse engineering with REA](usecases/rea-reverse-engineering.md) | Evidence-based inspection of binaries, packages, firmware, and native crash dumps. | Plugin |
 | [Feature planning with sub-agents](usecases/matt-pocock-skills-subagents.md) | A planning-to-issues workflow with example artifacts and delegated implementation steps. | Walkthrough |
+| [Parallel coding lanes (oh-my-hermes)](usecases/oh-my-hermes-parallel-lanes.md) | A coding goal split into a verified graph of parallel lanes, each on its own model. | Project |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -100,6 +101,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [ComfyUI orchestration](usecases/comfyui-workflow-orchestration.md) | Node-based image and video generation workflows launched and managed through Hermes. | Guide |
 | [HTML → MP4 video](usecases/video-generation-html-to-mp4.md) | Designed HTML compositions rendered into narrated, animated video files. | Guide |
 | [Translation with back-checks](usecases/translation-backcheck-plugin.md) | Translation, classification, and heuristic back-translation checks through an async plugin. | Plugin |
+| [One post → eight platforms (PostKitty)](usecases/postkitty-cross-platform-posts.md) | Per-platform text, face-aware crops, vertical clips, and upload checks from one draft. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -124,6 +126,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Obsidian second brain](usecases/obsidian-second-brain.md) | Persistent research notes, daily dashboards, and connected knowledge in an Obsidian vault. | Guide |
 | [Multi-platform social research](usecases/multi-platform-research.md) | A unified brief from Reddit, X, YouTube, Hacker News, and prediction-market research. | Skill |
 | [Weather-market research pattern](usecases/weather-trading-polymarket.md) | A historical weather-feed and market-scoring account; primary source URL missing. | Case study |
+| [Structured web data (Apify)](usecases/apify-structured-web-data.md) | Clean JSON from ready-made scrapers for maps, social, shopping, and site crawls. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -183,6 +186,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Voice assistant workflows](usecases/voice-assistant.md) | CLI microphone conversations, messaging voice notes, and Discord voice interactions. | Guide |
 | [Continuous live voice](usecases/hermes-live-voice.md) | Interruptible voice sessions with durable background tasks and reconnect completion notices. | Plugin |
 | [Hermes MCP conversation bridge](usecases/hermes-mcp-conversation-bridge.md) | Conversation history, message events, gateway sending, and opt-in tools for MCP clients. | Plugin |
+| [iPhone and Apple Watch client (Conduit)](usecases/conduit-iphone-watch-client.md) | Chat, live voice calls, approvals, and job alerts for your Hermes host on iPhone, iPad, and Watch. | Project |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -202,6 +206,8 @@ A format label describes what is available. It does not mean we ran or audited t
 | [YantrikDB memory via MCP](usecases/yantrikdb-memory-mcp.md) | Persistent cognitive memory with vector, graph, temporal, and contradiction-aware retrieval. | Project |
 | [Hermes Memory OS](usecases/hermes-memory-os.md) | Layered session search, trusted facts, hybrid retrieval, extraction, and a self-curating wiki. | Project |
 | [Zouroboros executor bridge](usecases/zouroboros-swarm-bridge.md) | An archived adapter pattern for running Hermes inside a multi-agent orchestrator. | Project |
+| [Cited Markdown memory (GBrain)](usecases/gbrain-cited-markdown-memory.md) | Cited answers from a typed graph over your Markdown notes, shared with other agents over MCP. | Project |
+| [Lossless context engine (LCM-X)](usecases/lcm-x-lossless-context.md) | Bounded prompts with every raw turn kept and recoverable after compaction. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -214,6 +220,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Local API trace debugging](usecases/local-api-trace-debugging.md) | Provider requests, tool payloads, streamed responses, and token usage in a local viewer. | Project |
 | [ClawBench browser evaluation](usecases/clawbench-browser-agent-evaluation.md) | Isolated browser tasks with interception-based scoring and multi-layer execution traces. | Project |
 | [RL training and benchmarks](usecases/rl-training-benchmarks.md) | Agent trajectory generation, benchmark evaluation, and reinforcement-learning environment patterns. | Guide |
+| [OpenTelemetry run tracing](usecases/hermes-otel-tracing.md) | One trace per turn with model, tool, approval, and sub-agent spans plus token and cost metrics. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 

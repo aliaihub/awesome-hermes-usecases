@@ -690,6 +690,69 @@
       "outcome": "Agent trajectory generation, benchmark evaluation, and reinforcement-learning environment patterns.",
       "format": "Guide",
       "requires": "Hermes environment development setup; suitable compute; optional tracking or training services."
+    },
+    {
+      "slug": "gbrain-cited-markdown-memory",
+      "title": "Cited Markdown memory (GBrain)",
+      "category": "Orchestration & Agent Memory",
+      "outcome": "Cited answers from a typed graph over your Markdown notes, shared with other agents over MCP.",
+      "format": "Project",
+      "requires": "GBrain CLI (Bun or release binary); Hermes MCP client; optional Postgres + pgvector.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "lcm-x-lossless-context",
+      "title": "Lossless context engine (LCM-X)",
+      "category": "Orchestration & Agent Memory",
+      "outcome": "Bounded prompts with every raw turn kept and recoverable after compaction.",
+      "format": "Plugin",
+      "requires": "hermes-lcm-x plugin; local SQLite; optional embedding and reranking keys.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "hermes-otel-tracing",
+      "title": "OpenTelemetry run tracing",
+      "category": "Observability & Evaluation",
+      "outcome": "One trace per turn with model, tool, approval, and sub-agent spans plus token and cost metrics.",
+      "format": "Plugin",
+      "requires": "hermes_otel plugin; an OTLP backend such as Phoenix, Langfuse, or Jaeger.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "apify-structured-web-data",
+      "title": "Structured web data (Apify)",
+      "category": "Knowledge & Research",
+      "outcome": "Clean JSON from ready-made scrapers for maps, social, shopping, and site crawls.",
+      "format": "Plugin",
+      "requires": "Apify plugin; Apify account and API token; usage billed per Actor run.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "oh-my-hermes-parallel-lanes",
+      "title": "Parallel coding lanes (oh-my-hermes)",
+      "category": "Coding & Engineering",
+      "outcome": "A coding goal split into a verified graph of parallel lanes, each on its own model.",
+      "format": "Project",
+      "requires": "oh-my-hermes CLI and routing skill; Hermes gateway; model providers per lane.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "conduit-iphone-watch-client",
+      "title": "iPhone and Apple Watch client (Conduit)",
+      "category": "Interfaces & Integrations",
+      "outcome": "Chat, live voice calls, approvals, and job alerts for your Hermes host on iPhone, iPad, and Watch.",
+      "format": "Project",
+      "requires": "Hermes dashboard reachable over HTTPS or Tailscale; Conduit app; notifier plugin.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "postkitty-cross-platform-posts",
+      "title": "One post → eight platforms (PostKitty)",
+      "category": "Content & Marketing",
+      "outcome": "Per-platform text, face-aware crops, vertical clips, and upload checks from one draft.",
+      "format": "Plugin",
+      "requires": "postkitty plugin; Hermes 0.22.7+; ffmpeg for video.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
     }
   ]
 }
