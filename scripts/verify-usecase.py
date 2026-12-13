@@ -24,7 +24,7 @@ from urllib.error import HTTPError
 GITHUB_API = "https://api.github.com/repos/{owner}/{repo}"
 
 # Regex to capture github.com URLs: https://github.com/<owner>/<repo>[optional trailing /...]
-GITHUB_URL_RE = re.compile(r'https://github\.com/([^/\s\)\]\>]+)/([^/\s\)\]\>]+)')
+GITHUB_URL_RE = re.compile(r'https://github\.com/([^/\s\)\]\>`"\'#?]+)/([^/\s\)\]\>`"\'#?]+)')
 
 # Not used — parse_source_urls_from_markdown is regex-free
 
@@ -272,8 +272,12 @@ def parse_source_urls_from_markdown(path: str):
     GitHub repos and trailing punctuation.
     """
     text = Path(path).read_text(encoding="utf-8")
+    # URLs inside code are commands, config values or API endpoints shown as
+    # examples (often auth-gated), not sources: drop fenced blocks and inline spans.
+    text = re.sub(r'^[ \t]*(`{3,}|~{3,}).*?^[ \t]*\1[ \t]*$', '', text, flags=re.M | re.S)
+    text = re.sub(r'(`+)(?!`).+?(?<!`)\1(?!`)', '', text)
     # find all http(s) URLs regardless of wrapping chars
-    raw = re.findall(r'https?://[^\s\)\>\]]+', text, re.IGNORECASE)
+    raw = re.findall(r'https?://[^\s\)\>\]`"\']+', text, re.IGNORECASE)
     seen = set()
     urls = []
     image_exts = ('.png', '.jpg', '.jpeg', '.gif', '.svg', '.ico', '.webp', '.mp4')
