@@ -753,6 +753,60 @@
       "format": "Plugin",
       "requires": "postkitty plugin; Hermes 0.22.7+; ffmpeg for video.",
       "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "icarus-self-memory-training",
+      "title": "Self-memory and replacement-model training (Icarus)",
+      "category": "Orchestration & Agent Memory",
+      "outcome": "Shared Markdown memory from sessions, exportable as fine-tuning data for a cheaper replacement model.",
+      "format": "Plugin",
+      "requires": "Icarus plugin; writable notes folder; optional Together AI key and Obsidian.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "inkbox-email-phone-identity",
+      "title": "Email, phone, SMS, and iMessage identity (Inkbox)",
+      "category": "Interfaces & Integrations",
+      "outcome": "Your agent's own mailbox and phone number, with inbound messages and calls routed into Hermes sessions.",
+      "format": "Plugin",
+      "requires": "Inkbox plugin and account; running Hermes gateway; OpenAI Realtime for live calls.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "chrome-profiles-browser-switching",
+      "title": "Named Chrome profile switching",
+      "category": "Interfaces & Integrations",
+      "outcome": "One command to point every Hermes browser tool at a different logged-in Chromium profile.",
+      "format": "Plugin",
+      "requires": "hermes-plugin-chrome-profiles; Chrome, Chromium, Brave, or Edge; Hermes 0.23.1+.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "factonio-feature-to-tested-pr",
+      "title": "Feature request → tested pull request (Factonio)",
+      "category": "Coding & Engineering",
+      "outcome": "A spec, acceptance contract, parallel build, and cross-vendor verification before a PR opens.",
+      "format": "Plugin",
+      "requires": "Factonio plugin; git plus gh or glab; Build and Verify models from different vendors.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "conduit-desktop-client",
+      "title": "Desktop tray client (Conduit)",
+      "category": "Interfaces & Integrations",
+      "outcome": "Hermes chats, approvals, and a shared agent browser in a Mac, Windows, or Linux tray app.",
+      "format": "Project",
+      "requires": "Hermes dashboard reachable over HTTPS or Tailscale; Conduit desktop app; notifier plugin.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "super-hermes-prism-analysis",
+      "title": "Self-written analysis prisms (Super Hermes)",
+      "category": "Knowledge & Research",
+      "outcome": "Code or document analysis with a report of what the lens examined and what it skipped.",
+      "format": "Skill",
+      "requires": "Five prism-* skills from the Skills Hub; any Hermes-supported model.",
+      "validation": "Sources linked below; workflow not run during this catalog update."
     }
   ]
 }
