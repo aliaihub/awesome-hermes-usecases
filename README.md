@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-97-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-98-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -36,7 +36,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 - [Business & Administration](#business--administration) · 10
 - [Coding & Engineering](#coding--engineering) · 10
 - [Content & Marketing](#content--marketing) · 9
-- [Personal Productivity](#personal-productivity) · 7
+- [Personal Productivity](#personal-productivity) · 8
 - [Knowledge & Research](#knowledge--research) · 6
 - [Home & Devices](#home--devices) · 3
 - [Infrastructure & Security](#infrastructure--security) · 5
@@ -117,6 +117,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Personal AI hub](usecases/personal-ai-hub-apple-health-threads-gmail.md) | Health, social, inbox, and calendar context brought into one Telegram workspace. | Case study |
 | [Quantified-self Life OS](usecases/quantified-self-life-os.md) | Structured routine tracking with scheduled reflections and evidence-bounded correlation summaries. | Project |
 | [Zero-token notifications](usecases/zero-token-notifications.md) | Script-based change detection that calls the model only when there is a signal. | Project |
+| [Apartment scouting](usecases/apartment-scouting.md) | A daily Hermes job that turns rental alerts into a scored short list for human review. | Case study |
 
 [↑ Browse categories](#find-a-use-case)
 

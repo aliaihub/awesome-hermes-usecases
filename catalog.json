@@ -825,6 +825,15 @@
       "format": "Skill",
       "requires": "Five prism-* skills from the Skills Hub; any Hermes-supported model.",
       "validation": "Sources linked below; workflow not run during this catalog update."
+    },
+    {
+      "slug": "apartment-scouting",
+      "title": "Apartment scouting",
+      "category": "Personal Productivity",
+      "outcome": "A daily Hermes job that turns rental alerts into a scored short list for human review.",
+      "format": "Case study",
+      "requires": "Hermes Agent; Himalaya email skill; dedicated inbox for rental alerts; Maps and browser tools; cron; custom apartment-scout skill.",
+      "validation": "Primary source is a first-person write-up with setup, prompts, rubric, and a video walkthrough; the author's inbox and filters are private and the workflow was not independently re-run for this catalog."
     }
   ]
 }
