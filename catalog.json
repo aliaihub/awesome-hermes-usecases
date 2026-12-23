@@ -870,6 +870,96 @@
       "format": "Case study",
       "requires": "Ticket or inbox access; scoped admin credentials; approval channel; author configuration is private.",
       "validation": "Based on the excerpt Nous publishes on its official user stories page; the original Reddit thread was not opened for this catalog. Workflow not run."
+    },
+    {
+      "slug": "telephony-outbound-calls-sms",
+      "title": "Outbound calls and texts (Twilio)",
+      "category": "Interfaces & Integrations",
+      "outcome": "Confirmed phone calls and texts from a number your agent owns, with inbound texts checked by polling.",
+      "format": "Skill",
+      "requires": "Official telephony skill; Twilio account and number; optional Bland.ai or Vapi account for conversational calls.",
+      "validation": "Official skill source and a first-person walkthrough reviewed; no calls or texts were placed."
+    },
+    {
+      "slug": "data-broker-removal-unbroker",
+      "title": "Data-broker removal",
+      "category": "Personal Productivity",
+      "outcome": "Your exposed listings found, removal requests filed, and re-listings checked on a schedule.",
+      "format": "Skill",
+      "requires": "Official unbroker skill; recorded consent; browser tools; optional email credentials or Browserbase.",
+      "validation": "Official skill source reviewed; no broker requests were submitted."
+    },
+    {
+      "slug": "docs-drift-detection",
+      "title": "Docs-drift detection",
+      "category": "Coding & Engineering",
+      "outcome": "A weekly report of merged code changes whose documentation was not updated.",
+      "format": "Guide",
+      "requires": "Authenticated GitHub CLI with repository read access; messaging channel for delivery.",
+      "validation": "Official blueprint reviewed; scheduled job not run."
+    },
+    {
+      "slug": "oss-supply-chain-forensics",
+      "title": "Supply-chain forensics",
+      "category": "Infrastructure & Security",
+      "outcome": "An evidence-cited report on suspicious commits, deleted activity, or a possible repository compromise.",
+      "format": "Skill",
+      "requires": "Official oss-forensics skill; Git and GitHub API access; optional Google Cloud BigQuery access.",
+      "validation": "Official skill source reviewed; no investigation was run."
+    },
+    {
+      "slug": "raspberry-pi-host",
+      "title": "Raspberry Pi host",
+      "category": "Hosting & Model Providers",
+      "outcome": "A low-power, always-on Hermes host that can also build and flash microcontroller projects.",
+      "format": "Case study",
+      "requires": "64-bit Raspberry Pi; Raspberry Pi OS Lite 64-bit; cloud model provider; Telegram bot.",
+      "validation": "First-person build reviewed; not reproduced on a Raspberry Pi."
+    },
+    {
+      "slug": "field-service-live-qc",
+      "title": "Live field-service checks",
+      "category": "Business & Administration",
+      "outcome": "Problem service reports flagged to the manager and technician while the route is still running.",
+      "format": "Case study",
+      "requires": "Service reports Hermes can read; Telegram for the manager; Slack for technicians; author integration is private.",
+      "validation": "Based on the excerpt Nous publishes on its official user stories page; the original Reddit thread was not opened for this catalog. Workflow not run."
+    },
+    {
+      "slug": "slack-company-data-questions",
+      "title": "Company data questions in Slack",
+      "category": "Business & Administration",
+      "outcome": "Plain-language answers from company data sources for teammates who do not write SQL.",
+      "format": "Guide",
+      "requires": "Slack gateway; OneQuery and its Hermes skill, or your own read-only connections; data source credentials.",
+      "validation": "A brief first-person report and a separate OneQuery tutorial reviewed; queries not run."
+    },
+    {
+      "slug": "local-email-gatekeeper",
+      "title": "Local email gatekeeper",
+      "category": "Infrastructure & Security",
+      "outcome": "Useful email passed to the agent while security codes, resets, and bank notices stay out of reach.",
+      "format": "Case study",
+      "requires": "Separate always-on machine or account for the filter; mailbox access; author filter is private.",
+      "validation": "Based on the excerpt Nous publishes on its official user stories page; the original Reddit thread was not opened for this catalog. Workflow not run."
+    },
+    {
+      "slug": "mealie-kroger-grocery-cart",
+      "title": "Recipes to grocery cart",
+      "category": "Personal Productivity",
+      "outcome": "A tidy recipe library, scaled portions, and a weekly grocery pickup cart ready for review.",
+      "format": "Case study",
+      "requires": "Self-hosted Mealie; Kroger account and developer API access; author integration is private.",
+      "validation": "Based on the excerpt Nous publishes on its official user stories page; the original Reddit thread was not opened for this catalog. Workflow not run."
+    },
+    {
+      "slug": "whatsapp-family-budget-bot",
+      "title": "Family budget bot (WhatsApp)",
+      "category": "Personal Productivity",
+      "outcome": "Card charges sorted by category, with budget questions answered in a family WhatsApp chat.",
+      "format": "Case study",
+      "requires": "Android phone with forwarded card SMS alerts; webhook endpoint with TLS; WhatsApp number; custom Python tools.",
+      "validation": "First-person architecture write-up reviewed; no code repository is linked and the workflow was not run."
     }
   ]
 }
