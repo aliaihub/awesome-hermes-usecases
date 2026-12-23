@@ -34,9 +34,9 @@ The author's filter is not in the excerpt. A generic version:
 
 1. Run the filter on a different machine, or at least under an account Hermes cannot access.
 2. Give mailbox credentials only to the filter.
-3. Copy approved messages to a separate mailbox or folder for the agent. Start with an allowlist of known senders.
+3. Copy approved messages to a separate mailbox with its own login. A folder in the original mailbox is not enough, because the same login can usually read the withheld mail too. Start with an allowlist of known senders.
 4. Withhold security codes, reset links, new-device alerts, and financial senders. When unsure, withhold.
-5. Connect Hermes only to the filtered mailbox, using the [agent email guide](https://hermesagent.com/docs/guides/agent-email-address).
+5. Give Hermes only the filtered mailbox's login, using the [agent email guide](https://hermesagent.com/docs/guides/agent-email-address).
 6. Send yourself test codes and resets, and confirm none arrive.
 
 ## Prompts
