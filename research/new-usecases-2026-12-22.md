@@ -24,8 +24,12 @@ Candidates came from the 440 stories on the [official user stories page](https:/
 ## Open checks
 
 - **Four Reddit threads were not opened:** solo IT desk, field-service checks, email gatekeeper, and grocery cart. Those pages use only what Nous excerpts, say so in their Validation row, and mark adapted setup and prompts. Read the threads and add the authors' real details.
-- **Star counts were not checked** for `setasoma/mycodo-hermes-skill` and `Adolanium/hermes-gadget-sdk`.
-- **`scripts/verify-usecase.py` was not run** because the drafting environment could not reach the GitHub API or most source sites. No verification reports are included; CI should produce the first results.
+
+## Source verification
+
+The first CI run on pull request #36 passed 13 of 14 pages. `setasoma/mycodo-hermes-skill` had 23 stars and `Adolanium/hermes-gadget-sdk` had 646, both above the 10-star threshold.
+
+The company data questions page scored 100/100 but failed because Hacker News answers HEAD requests with 405. The checker now retries those with GET. Other client errors, including a 404 after the retry, still fail.
 
 ## Correction
 

@@ -27,7 +27,7 @@ A primary source is **live evidence that the usecase actually happened** — not
 When you open a PR that touches `usecases/*.md`, the CI pipeline runs:
 
 1. **GitHub star check** - every `github.com/owner/repo` URL is resolved via the GitHub API. Minimum threshold: 10 stars. Exception: brand-new repos can use the `nascent` PR label or include `nascent` in the PR title to pass during their first 48 hours.
-2. **Source-alive check** — every non-GitHub URL gets a HEAD request. 403/429 → yellow (not red), because anti-bot protection ≠ dead link. URLs inside code (fenced blocks or `` `inline spans` ``) and loopback addresses are skipped: install scripts, config values and API endpoints are examples, not sources, so link real sources as plain Markdown links.
+2. **Source-alive check** — every non-GitHub URL gets a HEAD request, retried with GET if the server does not support HEAD (405/501). 403/429 → yellow (not red), because anti-bot protection ≠ dead link. URLs inside code (fenced blocks or `` `inline spans` ``) and loopback addresses are skipped: install scripts, config values and API endpoints are examples, not sources, so link real sources as plain Markdown links.
 3. **Reddit mention detection** (optional) — if the usecase claims Reddit origin, a `--reddit-query` search attempts to corroborate. 403 from Reddit is documented, not a failure.
 4. **Confidence score** — weighted composite of the above. Thresholds:
    - < 50 → **red**: likely fabrication, missing corroboration, or stale links
