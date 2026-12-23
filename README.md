@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-98-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-112-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -33,18 +33,18 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 **Browse workflows by goal**
 
-- [Business & Administration](#business--administration) · 10
-- [Coding & Engineering](#coding--engineering) · 10
+- [Business & Administration](#business--administration) · 14
+- [Coding & Engineering](#coding--engineering) · 11
 - [Content & Marketing](#content--marketing) · 9
-- [Personal Productivity](#personal-productivity) · 8
+- [Personal Productivity](#personal-productivity) · 11
 - [Knowledge & Research](#knowledge--research) · 6
-- [Home & Devices](#home--devices) · 3
-- [Infrastructure & Security](#infrastructure--security) · 5
+- [Home & Devices](#home--devices) · 5
+- [Infrastructure & Security](#infrastructure--security) · 7
 
 **Configure and extend Hermes**
 
-- [Hosting & Model Providers](#hosting--model-providers) · 14
-- [Interfaces & Integrations](#interfaces--integrations) · 11
+- [Hosting & Model Providers](#hosting--model-providers) · 15
+- [Interfaces & Integrations](#interfaces--integrations) · 12
 - [Orchestration & Agent Memory](#orchestration--agent-memory) · 16
 - [Observability & Evaluation](#observability--evaluation) · 6
 
@@ -70,6 +70,10 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Team Telegram assistant](usecases/team-telegram-assistant.md) | A shared team bot with per-user sessions and optional Docker terminal isolation. | Local demo |
 | [Teams meeting → action pipeline](usecases/teams-meeting-action-pipeline.md) | Meeting transcripts turned into durable summaries in Teams, Notion, or Linear. | Guide |
 | [Feishu and WeCom assistants](usecases/enterprise-messaging-feishu-wecom.md) | Always-on enterprise chat assistants with platform-specific media and vision support. | Case study |
+| [Company-knowledge Slack assistant](usecases/slack-company-knowledge-assistant.md) | A private Slack assistant that answers from curated company documents with restricted tools. | Case study |
+| [Solo IT support desk](usecases/solo-it-support-desk.md) | Routine IT requests resolved or prepared for a one-line approval by a single administrator. | Case study |
+| [Live field-service checks](usecases/field-service-live-qc.md) | Problem service reports flagged to the manager and technician while the route is still running. | Case study |
+| [Company data questions in Slack](usecases/slack-company-data-questions.md) | Plain-language answers from company data sources for teammates who do not write SQL. | Guide |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -87,6 +91,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Feature planning with sub-agents](usecases/matt-pocock-skills-subagents.md) | A planning-to-issues workflow with example artifacts and delegated implementation steps. | Walkthrough |
 | [Parallel coding lanes (oh-my-hermes)](usecases/oh-my-hermes-parallel-lanes.md) | A coding goal split into a verified graph of parallel lanes, each on its own model. | Project |
 | [Feature request → tested pull request (Factonio)](usecases/factonio-feature-to-tested-pr.md) | A spec, acceptance contract, parallel build, and cross-vendor verification before a PR opens. | Plugin |
+| [Docs-drift detection](usecases/docs-drift-detection.md) | A weekly report of merged code changes whose documentation was not updated. | Guide |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -118,6 +123,9 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Quantified-self Life OS](usecases/quantified-self-life-os.md) | Structured routine tracking with scheduled reflections and evidence-bounded correlation summaries. | Project |
 | [Zero-token notifications](usecases/zero-token-notifications.md) | Script-based change detection that calls the model only when there is a signal. | Project |
 | [Apartment scouting](usecases/apartment-scouting.md) | A daily Hermes job that turns rental alerts into a scored short list for human review. | Case study |
+| [Data-broker removal](usecases/data-broker-removal-unbroker.md) | Your exposed listings found, removal requests filed, and re-listings checked on a schedule. | Skill |
+| [Recipes to grocery cart](usecases/mealie-kroger-grocery-cart.md) | A tidy recipe library, scaled portions, and a weekly grocery pickup cart ready for review. | Case study |
+| [Family budget bot (WhatsApp)](usecases/whatsapp-family-budget-bot.md) | Card charges sorted by category, with budget questions answered in a family WhatsApp chat. | Case study |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -141,6 +149,8 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Home Assistant control](usecases/home-assistant-control.md) | Conversational entity lookup, state reads, and service calls for a smart home. | Guide |
 | [Android device control](usecases/android-device-control.md) | Remote taps, swipes, screenshots, and screen reading from a Hermes conversation. | Plugin |
 | [iPhone companion](usecases/hermes-ios-native-engine.md) | An iOS interface with voice, camera, widgets, and permissioned sensor context. | Project |
+| [Mushroom grow-tent controller](usecases/mycodo-mushroom-grow-tent.md) | Sensor checks every 30 minutes that switch a fan and humidifier, then verify the result. | Skill |
+| [Push-to-talk desk gadget](usecases/hermes-gadget-desk-device.md) | A small screen, microphone, and speaker that sends spoken questions to your own Hermes. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -153,6 +163,8 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Authorized testing with Kali](usecases/autonomous-penetration-testing.md) | A scoped security-assessment workflow with approval gates and structured reports. | Skill |
 | [OpenShell sandbox](usecases/hermes-openshell-sandbox.md) | Hermes tools operating within external network, filesystem, syscall, and inference policies. | Project |
 | [Stored-reply number masking](usecases/final-response-pii-redaction.md) | Selected SSN and card-number formats masked in stored final replies. | Plugin |
+| [Supply-chain forensics](usecases/oss-supply-chain-forensics.md) | An evidence-cited report on suspicious commits, deleted activity, or a possible repository compromise. | Skill |
+| [Local email gatekeeper](usecases/local-email-gatekeeper.md) | Useful email passed to the agent while security codes, resets, and bank notices stay out of reach. | Case study |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -176,6 +188,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Integrated self-hosted stack](usecases/integrated-self-hosted-hermes-stack.md) | A tiered Docker stack for inference, search, memory, automation, and monitoring. | Project |
 | [Declarative Kubernetes fleet](usecases/kubernetes-declarative-agent-fleet.md) | Agent configuration, skills, schedules, and storage reconciled from Kubernetes resources. | Project |
 | [Razorpay employee-agent fleet](usecases/razorpay-isolated-employee-agents.md) | A production account of isolated employee agents with controlled, attributable network access. | Case study |
+| [Raspberry Pi host](usecases/raspberry-pi-host.md) | A low-power, always-on Hermes host that can also build and flash microcontroller projects. | Case study |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -194,6 +207,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Email, phone, SMS, and iMessage identity (Inkbox)](usecases/inkbox-email-phone-identity.md) | Your agent's own mailbox and phone number, with inbound messages and calls routed into Hermes sessions. | Plugin |
 | [Named Chrome profile switching](usecases/chrome-profiles-browser-switching.md) | One command to point every Hermes browser tool at a different logged-in Chromium profile. | Plugin |
 | [Desktop tray client (Conduit)](usecases/conduit-desktop-client.md) | Hermes chats, approvals, and a shared agent browser in a Mac, Windows, or Linux tray app. | Project |
+| [Outbound calls and texts (Twilio)](usecases/telephony-outbound-calls-sms.md) | Confirmed phone calls and texts from a number your agent owns, with inbound texts checked by polling. | Skill |
 
 [↑ Browse categories](#find-a-use-case)
 

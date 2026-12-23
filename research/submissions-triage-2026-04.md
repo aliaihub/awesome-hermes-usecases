@@ -1,5 +1,10 @@
 # Submission Triage — April 2026
 
+> [!IMPORTANT]
+> **Correction, December 22, 2026.** This triage said agent profiles are OpenClaw vocabulary and not a Hermes feature. That is wrong as a description of Hermes: [profiles are documented](https://hermesagent.com/docs/user-guide/profiles) as independent agents with their own config, memory, sessions, skills, and gateway state. Do not use the word "profile" as a reason to reject a submission.
+>
+> The claim counted against `ai-executive-team-discord`, `multi-agent-code-review-pipeline`, and `multi-agent-orchestration`. Their sources were also judged weak, so they are reopened for review, not approved. The original text below is kept as a record.
+
 A verdict on 20 candidate use cases submitted for inclusion. Each was evaluated against the evidence rule in [CONTRIBUTING.md](../CONTRIBUTING.md) and against a second test the rule doesn't explicitly cover: **does the write-up describe Hermes Agent specifically, or is it framework-agnostic?**
 
 The second test matters. Many of the submissions use vocabulary like "the agent framework," "isolated profiles," and "the model" without any Hermes-specific primitive (`hermes gateway`, `~/.hermes/`, `hermes cron create`, `SKILL.md`, the Docker terminal backend, delegation, `[SILENT]`, MCP mode, `~/.hermes/skills/`). Applying that test surfaces a pattern: most entries could describe any agent framework, and a few are demonstrably about other systems.

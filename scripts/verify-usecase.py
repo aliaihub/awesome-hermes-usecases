@@ -39,15 +39,16 @@ def fetch_json(url: str) -> dict:
         return json.load(resp)
 
 
-def check_source_alive(url: str) -> dict:
+def check_source_alive(url: str, method: str = "HEAD") -> dict:
     """
     Perform an HTTP HEAD check on any URL. Returns status mapping.
 
     403/429 are flagged as "yellow" (anti-bot protection, not necessarily dead).
+    405/501 on HEAD means the method is unsupported, so the URL is retried with GET.
     Everything else follows standard HTTP semantics.
     """
     try:
-        req = Request(url, method="HEAD", headers={
+        req = Request(url, method=method, headers={
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                           "AppleWebKit/537.36 (KHTML, like Gecko) "
                           "Chrome/120.0.0.0 Safari/537.36",
@@ -63,6 +64,8 @@ def check_source_alive(url: str) -> dict:
                 return {"url": url, "status": f"unexpected-{code}", "code": code, "flag": "red"}
     except HTTPError as e:
         code = e.code
+        if method == "HEAD" and code in (405, 501):
+            return check_source_alive(url, method="GET")
         if code in (403, 429):
             return {"url": url, "status": "blocked", "code": code, "flag": "yellow"}
         elif 400 <= code < 500:
