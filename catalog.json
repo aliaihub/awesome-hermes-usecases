@@ -834,6 +834,42 @@
       "format": "Case study",
       "requires": "Hermes Agent; Himalaya email skill; dedicated inbox for rental alerts; Maps and browser tools; cron; custom apartment-scout skill.",
       "validation": "Primary source is a first-person write-up with setup, prompts, rubric, and a video walkthrough; the author's inbox and filters are private and the workflow was not independently re-run for this catalog."
+    },
+    {
+      "slug": "mycodo-mushroom-grow-tent",
+      "title": "Mushroom grow-tent controller",
+      "category": "Home & Devices",
+      "outcome": "Sensor checks every 30 minutes that switch a fan and humidifier, then verify the result.",
+      "format": "Skill",
+      "requires": "Raspberry Pi 4 running Mycodo and InfluxDB; temperature, humidity, and CO2 sensors; relay-controlled fan and humidifier.",
+      "validation": "README, cron examples, and pitfall notes reviewed at the May 24, 2026 commit; skill and hardware not run."
+    },
+    {
+      "slug": "hermes-gadget-desk-device",
+      "title": "Push-to-talk desk gadget",
+      "category": "Home & Devices",
+      "outcome": "A small screen, microphone, and speaker that sends spoken questions to your own Hermes.",
+      "format": "Plugin",
+      "requires": "Hermes Agent 0.21.6 or newer; supported ESP32-S3 board or the desktop simulator; speech-to-text and text-to-speech.",
+      "validation": "Plugin docs and a first-person build reviewed; firmware and hardware not run."
+    },
+    {
+      "slug": "slack-company-knowledge-assistant",
+      "title": "Company-knowledge Slack assistant",
+      "category": "Business & Administration",
+      "outcome": "A private Slack assistant that answers from curated company documents with restricted tools.",
+      "format": "Case study",
+      "requires": "Linux server; Slack app with Socket Mode; Tailscale; curated Markdown company documents.",
+      "validation": "First-person setup guide reviewed; the company documents are private and the deployment was not reproduced."
+    },
+    {
+      "slug": "solo-it-support-desk",
+      "title": "Solo IT support desk",
+      "category": "Business & Administration",
+      "outcome": "Routine IT requests resolved or prepared for a one-line approval by a single administrator.",
+      "format": "Case study",
+      "requires": "Ticket or inbox access; scoped admin credentials; approval channel; author configuration is private.",
+      "validation": "Based on the excerpt Nous publishes on its official user stories page; the original Reddit thread was not opened for this catalog. Workflow not run."
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Submission Triage — April 26, 2026 (Batch 2)
 
+> **Correction, December 22, 2026:** the "no OpenClaw vocabulary" test below wrongly treated agent profiles as foreign to Hermes. See the [correction in batch 1](submissions-triage-2026-04.md).
+
 A verdict on 6 additional candidate use cases submitted after the first batch. Same rules as [`submissions-triage-2026-04.md`](./submissions-triage-2026-04.md): evidence rule + Hermes-specific vs. framework-agnostic + no OpenClaw vocabulary.
 
 ## Summary

@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-98-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-102-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -33,12 +33,12 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 **Browse workflows by goal**
 
-- [Business & Administration](#business--administration) · 10
+- [Business & Administration](#business--administration) · 12
 - [Coding & Engineering](#coding--engineering) · 10
 - [Content & Marketing](#content--marketing) · 9
 - [Personal Productivity](#personal-productivity) · 8
 - [Knowledge & Research](#knowledge--research) · 6
-- [Home & Devices](#home--devices) · 3
+- [Home & Devices](#home--devices) · 5
 - [Infrastructure & Security](#infrastructure--security) · 5
 
 **Configure and extend Hermes**
@@ -70,6 +70,8 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Team Telegram assistant](usecases/team-telegram-assistant.md) | A shared team bot with per-user sessions and optional Docker terminal isolation. | Local demo |
 | [Teams meeting → action pipeline](usecases/teams-meeting-action-pipeline.md) | Meeting transcripts turned into durable summaries in Teams, Notion, or Linear. | Guide |
 | [Feishu and WeCom assistants](usecases/enterprise-messaging-feishu-wecom.md) | Always-on enterprise chat assistants with platform-specific media and vision support. | Case study |
+| [Company-knowledge Slack assistant](usecases/slack-company-knowledge-assistant.md) | A private Slack assistant that answers from curated company documents with restricted tools. | Case study |
+| [Solo IT support desk](usecases/solo-it-support-desk.md) | Routine IT requests resolved or prepared for a one-line approval by a single administrator. | Case study |
 
 [↑ Browse categories](#find-a-use-case)
 
@@ -141,6 +143,8 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Home Assistant control](usecases/home-assistant-control.md) | Conversational entity lookup, state reads, and service calls for a smart home. | Guide |
 | [Android device control](usecases/android-device-control.md) | Remote taps, swipes, screenshots, and screen reading from a Hermes conversation. | Plugin |
 | [iPhone companion](usecases/hermes-ios-native-engine.md) | An iOS interface with voice, camera, widgets, and permissioned sensor context. | Project |
+| [Mushroom grow-tent controller](usecases/mycodo-mushroom-grow-tent.md) | Sensor checks every 30 minutes that switch a fan and humidifier, then verify the result. | Skill |
+| [Push-to-talk desk gadget](usecases/hermes-gadget-desk-device.md) | A small screen, microphone, and speaker that sends spoken questions to your own Hermes. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
