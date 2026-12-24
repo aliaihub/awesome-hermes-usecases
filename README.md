@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-112-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-113-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -35,7 +35,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 - [Business & Administration](#business--administration) · 14
 - [Coding & Engineering](#coding--engineering) · 11
-- [Content & Marketing](#content--marketing) · 9
+- [Content & Marketing](#content--marketing) · 10
 - [Personal Productivity](#personal-productivity) · 11
 - [Knowledge & Research](#knowledge--research) · 6
 - [Home & Devices](#home--devices) · 5
@@ -100,6 +100,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | Use case | What you get | Format |
 | --- | --- | --- |
 | [SEO audits and content briefs](usecases/seo-audits-content-briefs.md) | Technical audits, structured-data checks, local-search analysis, and content briefs. | Plugin |
+| [Check an expected backlink](usecases/expected-backlink-check.md) | Whether a page links to the URL you expect, with the anchor text, rel values and nofollow status. | Plugin |
 | [X social automation](usecases/x-social-automation-toolset.md) | Search, account reads, trend monitoring, and operator-approved social actions. | Plugin |
 | [Email marketing with Sequenzy](usecases/sequenzy-email-marketing-agent.md) | Lifecycle campaign drafts, subscriber workflows, test sends, and email reporting. | Skill |
 | [Autonovel: House of Bells](usecases/autonovel-house-of-bells.md) | A published example of a novel, artwork, audiobook, and website production pipeline. | Project |
