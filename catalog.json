@@ -185,6 +185,15 @@
       "requires": "hermes-seo and its managed runtime; browser dependencies; optional provider credentials."
     },
     {
+      "slug": "expected-backlink-check",
+      "title": "Check an expected backlink",
+      "category": "Content & Marketing",
+      "outcome": "Whether a page links to the URL you expect, with the anchor text, rel values and nofollow status.",
+      "format": "Plugin",
+      "requires": "LinkBunny Placement Checker plugin; Hermes 0.23.4 or later; two public HTTPS URLs.",
+      "validation": "For the Hermes catalog pull request opened 2026-11-26, one check ran in an empty Hermes 0.23.4 profile without a model. On 2026-12-24, the plugin's developer ran the first prompt in Hermes 1.1.0 with gpt-6.3-astra, and it returned found with nofollow. They then pasted the second prompt, which asked for the missing URLs. At their request, their coding agent supplied two public URLs and approved the check, which returned found with nofollow."
+    },
+    {
       "slug": "x-social-automation-toolset",
       "title": "X social automation",
       "category": "Content & Marketing",
