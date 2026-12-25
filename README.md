@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-112-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-113-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -43,7 +43,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 **Configure and extend Hermes**
 
-- [Hosting & Model Providers](#hosting--model-providers) · 15
+- [Hosting & Model Providers](#hosting--model-providers) · 16
 - [Interfaces & Integrations](#interfaces--integrations) · 12
 - [Orchestration & Agent Memory](#orchestration--agent-memory) · 16
 - [Observability & Evaluation](#observability--evaluation) · 6
@@ -189,6 +189,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Declarative Kubernetes fleet](usecases/kubernetes-declarative-agent-fleet.md) | Agent configuration, skills, schedules, and storage reconciled from Kubernetes resources. | Project |
 | [Razorpay employee-agent fleet](usecases/razorpay-isolated-employee-agents.md) | A production account of isolated employee agents with controlled, attributable network access. | Case study |
 | [Raspberry Pi host](usecases/raspberry-pi-host.md) | A low-power, always-on Hermes host that can also build and flash microcontroller projects. | Case study |
+| [Priced media generation](usecases/priced-media-generation.md) | Image, video, music and speech output under a quoted per-call spend ceiling. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
