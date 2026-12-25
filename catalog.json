@@ -960,6 +960,14 @@
       "format": "Case study",
       "requires": "Android phone with forwarded card SMS alerts; webhook endpoint with TLS; WhatsApp number; custom Python tools.",
       "validation": "First-person architecture write-up reviewed; no code repository is linked and the workflow was not run."
+    },
+    {
+      "slug": "priced-media-generation",
+      "title": "Priced media generation",
+      "category": "Hosting & Model Providers",
+      "outcome": "Image, video, music and speech output under a quoted per-call spend ceiling.",
+      "format": "Plugin",
+      "requires": "MartLLM API key with prepaid balance; martllm-mcp-local via npx; Node 18+."
     }
   ]
 }
