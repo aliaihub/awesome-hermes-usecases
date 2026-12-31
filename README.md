@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-112-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-113-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -35,7 +35,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 - [Business & Administration](#business--administration) · 14
 - [Coding & Engineering](#coding--engineering) · 11
-- [Content & Marketing](#content--marketing) · 9
+- [Content & Marketing](#content--marketing) · 10
 - [Personal Productivity](#personal-productivity) · 11
 - [Knowledge & Research](#knowledge--research) · 6
 - [Home & Devices](#home--devices) · 5
@@ -108,6 +108,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [HTML → MP4 video](usecases/video-generation-html-to-mp4.md) | Designed HTML compositions rendered into narrated, animated video files. | Guide |
 | [Translation with back-checks](usecases/translation-backcheck-plugin.md) | Translation, classification, and heuristic back-translation checks through an async plugin. | Plugin |
 | [One post → eight platforms (PostKitty)](usecases/postkitty-cross-platform-posts.md) | Per-platform text, face-aware crops, vertical clips, and upload checks from one draft. | Plugin |
+| [Video triage & repeat-safe downloads](usecases/video-triage-and-download.md) | VPS-safe video lookups, upfront credit quotes, and repeat-safe MP4 or audio downloads. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
